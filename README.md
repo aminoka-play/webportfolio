@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Amina Anarbaeva**, a 2nd year student at Ala Too College and a front-end developer in the making. It shows my projects, what I can do and how to contact me. I am looking for an internship where I can grow and work on real products.
 
-**Live website:** https://YOUR-USERNAME.github.io/YOUR-REPO/
+**Live website:** https://aminoka-play.github.io/webportfolio/
 
 ## Preview
 
