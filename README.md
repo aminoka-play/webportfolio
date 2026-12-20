@@ -4,10 +4,6 @@ Personal portfolio website of **Amina Anarbaeva**, a 2nd year student at Ala Too
 
 **Live website:** https://aminoka-play.github.io/webportfolio/
 
-## Preview
-
-![Portfolio preview](preview.png)
-
 ## Projects shown in the portfolio
 
 | Project | What it does | Live site | Code |
